@@ -1,6 +1,8 @@
 # Chimelab — Official Organization Website
 
-IRIAM Vライバー事務所「Chimelab（キメラボ）」の目的、所属ライバー、支援内容、応募導線をモバイルでも分かりやすく届けるために制作したWebサイトです。
+[English](README.md) | [日本語](README.ja.md)
+
+This is a website created to clearly convey the purpose of the IRIAM V-Liver agency "Chimelab," its affiliated Livers, its support offerings, and how to apply — including on mobile devices.
 
 [Live Site](https://chimelabhomepage.netlify.app/) · [Official X](https://x.com/chimelab_)
 
@@ -8,34 +10,34 @@ IRIAM Vライバー事務所「Chimelab（キメラボ）」の目的、所属�
 
 This is a real organization website built around Chimelab's “laboratory of individuality” concept. The implementation translates brand requirements into a multi-page information architecture, responsive navigation, creator profiles, support information, and an application flow.
 
-単なるHTML/CSSの練習ではなく、組織の世界観と訪問者の目的を両立させるために、情報設計、モバイル導線、コンテンツ表現を調整した制作実績です。
+It is not merely an HTML/CSS exercise; it is a production work in which information design, mobile navigation flows, and content presentation were tuned to balance the organization's worldview with visitors' goals.
 
 ## Purpose
 
-- 初めて訪れた人に事務所のコンセプトを伝える
-- 所属ライバーの個性と活動リンクへ短い導線を作る
-- サポート内容を整理し、応募前の不安を減らす
-- スマートフォンから応募フォームまで迷わず移動できるようにする
+- Communicate the agency's concept to first-time visitors
+- Create short paths to affiliated Livers' individuality and activity links
+- Organize the support offerings to reduce anxiety before applying
+- Enable smooth navigation from a smartphone to the application form without getting lost
 
 ## UI / UX design
 
-- 研究所を想起させる色・背景・タイポグラフィでブランドを統一
-- 共通headerを分離し、各ページから同じnavigationを利用
-- モバイル幅ではhamburger menuへ切り替え、主要導線を維持
-- profile/cardをクリックして情報を切り替えるinteractive content
-- `Apply` ページからGoogle Formsへ明示的に誘導
-- PCとスマートフォンの両方を前提に余白・文字サイズ・画像比率を調整
+- Unify the brand with colors, backgrounds, and typography evoking a laboratory
+- Separate a shared header so every page uses the same navigation
+- Switch to a hamburger menu at mobile widths while preserving key navigation paths
+- Interactive content that switches information when a profile/card is clicked
+- Explicitly guide visitors from the `Apply` page to Google Forms
+- Adjust spacing, font sizes, and image aspect ratios for both PC and smartphone
 
 ## Pages
 
 | Page | Purpose |
 | --- | --- |
-| `public/index.html` | ブランドと主要コンテンツの入口 |
-| `public/content.html` | 所属コンテンツをcard interactionで表示 |
-| `public/support.html` | 活動支援の説明 |
-| `public/research.html` | プロジェクト/活動情報 |
-| `public/apply.html` | 応募条件と外部フォームへの導線 |
-| `public/liver-*.html` | 個別ライバープロフィール |
+| `public/index.html` | Entry point for the brand and main content |
+| `public/content.html` | Displays affiliated content with card interactions |
+| `public/support.html` | Explanation of activity support |
+| `public/research.html` | Project / activity information |
+| `public/apply.html` | Application requirements and path to the external form |
+| `public/liver-*.html` | Individual Liver profiles |
 
 ## Architecture
 
